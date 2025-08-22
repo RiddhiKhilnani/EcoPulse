@@ -1,0 +1,80 @@
+/* Header container */
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #2c7a7b;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+h1{
+  color: white;
+}
+
+/* Title */
+.app-header h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+/* Hamburger icon - always visible */
+.hamburger {
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+.bar {
+  width: 25px;
+  height: 3px;
+  background-color: white;
+  margin: 4px 0;
+  transition: all 0.3s ease;
+}
+
+/* Hamburger animation when open */
+.rotate1 {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+
+.fade {
+  opacity: 0;
+}
+
+.rotate2 {
+  transform: rotate(-45deg) translate(5px, -5px);
+}
+
+/* Navigation menu - hidden by default */
+.nav-menu {
+  display: none;
+  flex-direction: column;
+  width: 100%;
+  background-color: #2c7a7b;
+  position: absolute;
+  top: 60px;
+  left: 0;
+}
+
+/* Show menu when open */
+.nav-menu.open {
+  display: flex;
+}
+
+/* Links styling */
+.nav-menu a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 15px 20px;
+  border-top: 1px solid #1f5a5b;
+}
+
+.nav-menu a:hover,
+.nav-menu a.active {
+  text-decoration: underline;
+}

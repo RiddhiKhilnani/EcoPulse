@@ -1,0 +1,54 @@
+[
+  {
+    "formData": {
+      "eventName": "Mumbai Beach Cleanup",
+      "organization": "Kushiyaan Foundation",
+      "contactPerson": "",
+      "phone": "9876543210",
+      "email": "kushiyaanfoundation@gmail.com",
+      "location": "Versova Beach",
+      "description": "Help us make Mumbai’s beaches cleaner and greener! 🌊\n Join volunteers, students, and community members for a hands-on cleanup drive at Versova Beach. Together, we’ll remove plastic and waste, protect marine life, and raise awareness about the importance of keeping our coastline healthy. Let’s take action for a cleaner, sustainable future!",
+      "date": "2025-08-25",
+      "time": "06:00",
+      "goal": "10 tons",
+      "category": ""
+    },
+    "media": [
+      "blob:http://localhost:3000/1f0b2682-6730-4734-8942-c9cc13ae8ad3"
+    ]
+  },
+  {
+    "formData": {
+      "eventName": "clean",
+      "organization": "org",
+      "contactPerson": "meh",
+      "phone": "1234567890",
+      "email": "iamdonewiththis@gmail.com",
+      "location": "Kolkata",
+      "description": "asgdfghj",
+      "date": "2025-08-04",
+      "time": "",
+      "goal": "10 tons",
+      "category": ""
+    },
+    "media": [
+      "blob:http://localhost:3000/60334f5f-fe46-4e2a-90b0-4340c6158f3f"
+    ]
+  },
+  {
+    "formData": {
+      "eventName": "clean",
+      "organization": "org",
+      "contactPerson": "meh",
+      "phone": "1234567890",
+      "email": "iamdonewiththis@gmail.com",
+      "location": "Kolkata",
+      "description": "asgdfghj",
+      "date": "",
+      "time": "",
+      "goal": "10 tons",
+      "category": ""
+    },
+    "media": []
+  }
+]
